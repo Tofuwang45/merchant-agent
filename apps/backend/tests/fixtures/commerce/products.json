@@ -1,0 +1,108 @@
+[
+  {
+    "id": "prod_acme_merino_tee",
+    "handle": "acme-merino-tee",
+    "title": "ACME Merino Tee",
+    "description": "Lightweight merino blend tee.",
+    "vendor": "ACME",
+    "product_type": "apparel",
+    "tags": ["apparel", "tops", "merino"],
+    "image_url": "https://cdn.example.com/acme/merino-tee.jpg",
+    "variants": [
+      {
+        "id": "var_acme_merino_tee_s",
+        "sku": "ACME-MT-S",
+        "title": "Small",
+        "price": {"amount": "49.0000", "currency": "USD"},
+        "compare_at_price": {"amount": "59.0000", "currency": "USD"},
+        "available_for_sale": true,
+        "inventory_quantity": 12,
+        "option_values": {"size": "S"}
+      },
+      {
+        "id": "var_acme_merino_tee_m",
+        "sku": "ACME-MT-M",
+        "title": "Medium",
+        "price": {"amount": "49.0000", "currency": "USD"},
+        "available_for_sale": false,
+        "inventory_quantity": 0,
+        "option_values": {"size": "M"}
+      }
+    ],
+    "default_variant_id": "var_acme_merino_tee_s",
+    "available_for_sale": true,
+    "min_price": {"amount": "49.0000", "currency": "USD"},
+    "max_price": {"amount": "49.0000", "currency": "USD"},
+    "updated_at": "2026-04-20T12:00:00Z"
+  },
+  {
+    "id": "prod_acme_leather_wallet",
+    "handle": "acme-leather-wallet",
+    "title": "ACME Leather Wallet",
+    "description": "Full-grain leather bifold.",
+    "vendor": "ACME",
+    "product_type": "accessories",
+    "tags": ["leather", "wallet"],
+    "image_url": "https://cdn.example.com/acme/leather-wallet.jpg",
+    "variants": [
+      {
+        "id": "var_acme_wallet_brown",
+        "sku": "ACME-LW-BROWN",
+        "title": "Brown",
+        "price": {"amount": "89.5000", "currency": "USD"},
+        "available_for_sale": true,
+        "inventory_quantity": 30,
+        "option_values": {"color": "brown"}
+      },
+      {
+        "id": "var_acme_wallet_black",
+        "sku": "ACME-LW-BLACK",
+        "title": "Black",
+        "price": {"amount": "89.5000", "currency": "USD"},
+        "available_for_sale": true,
+        "inventory_quantity": 7,
+        "option_values": {"color": "black"}
+      }
+    ],
+    "default_variant_id": "var_acme_wallet_brown",
+    "available_for_sale": true,
+    "min_price": {"amount": "89.5000", "currency": "USD"},
+    "max_price": {"amount": "89.5000", "currency": "USD"},
+    "updated_at": "2026-04-20T12:00:00Z"
+  },
+  {
+    "id": "prod_acme_cold_brew",
+    "handle": "acme-cold-brew",
+    "title": "ACME Cold Brew Concentrate",
+    "description": "12oz bottle of slow-steeped cold brew concentrate.",
+    "vendor": "ACME",
+    "product_type": "grocery",
+    "tags": ["coffee", "drink"],
+    "image_url": "https://cdn.example.com/acme/cold-brew.jpg",
+    "variants": [
+      {
+        "id": "var_acme_cold_brew_12oz",
+        "sku": "ACME-CB-12",
+        "title": "12oz",
+        "price": {"amount": "14.0000", "currency": "USD"},
+        "available_for_sale": true,
+        "inventory_quantity": 200,
+        "option_values": {"size": "12oz"}
+      },
+      {
+        "id": "var_acme_cold_brew_32oz",
+        "sku": "ACME-CB-32",
+        "title": "32oz",
+        "price": {"amount": "32.0000", "currency": "USD"},
+        "available_for_sale": true,
+        "inventory_quantity": 80,
+        "option_values": {"size": "32oz"}
+      }
+    ],
+    "default_variant_id": "var_acme_cold_brew_12oz",
+    "available_for_sale": true,
+    "min_price": {"amount": "14.0000", "currency": "USD"},
+    "max_price": {"amount": "32.0000", "currency": "USD"},
+    "updated_at": "2026-04-20T12:00:00Z"
+  }
+]

@@ -14,6 +14,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text as sa_text
 from sqlalchemy.orm import Session
 
+from merchant_agent.commerce import router as commerce_router
+from merchant_agent.commerce.cache.memory import MockCacheClient
+from merchant_agent.commerce.settings import CommerceSettings
 from merchant_agent.contract import Offer, StructuredQuery
 from merchant_agent.database import engine, get_db
 from merchant_agent.endpoints import search_products
@@ -37,6 +40,19 @@ async def lifespan(app: FastAPI):
         )
     except Exception as exc:
         logger.warning("default merchant warmup failed: %s", exc)
+
+    settings = CommerceSettings()
+    if settings.mock_mode:
+        app.state.commerce_cache = MockCacheClient()
+    else:
+        # Phase 4: swap in RedisJsonCacheClient. Until then, MOCK_MODE=1
+        # remains the supported configuration; fall back to the mock so the
+        # /commerce/v1 surface stays operational instead of crashing the app.
+        logger.warning(
+            "commerce_cache: MOCK_MODE=0 but no RedisJSON client wired yet; "
+            "falling back to in-memory MockCacheClient"
+        )
+        app.state.commerce_cache = MockCacheClient()
     yield
 
 
@@ -45,6 +61,7 @@ app = FastAPI(
     version="0.1.0",
     lifespan=lifespan,
 )
+app.include_router(commerce_router)
 
 app.add_middleware(
     CORSMiddleware,

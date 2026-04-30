@@ -1,0 +1,41 @@
+{
+  "handle_only": {
+    "source": "gpt",
+    "merchant_id": "acme",
+    "product_handle": "acme-merino-tee",
+    "currency": "USD",
+    "country": "US",
+    "language": "en"
+  },
+  "sku_only": {
+    "source": "perplexity",
+    "merchant_id": "acme",
+    "sku": "ACME-LW-BLACK",
+    "currency": "USD"
+  },
+  "variant_id_only": {
+    "source": "claude",
+    "merchant_id": "acme",
+    "variant_id": "var_acme_cold_brew_32oz",
+    "currency": "USD"
+  },
+  "handle_with_hallucinated_variant": {
+    "source": "gpt",
+    "merchant_id": "acme",
+    "product_handle": "acme-merino-tee",
+    "variant_id": "hallucinated-xyz",
+    "currency": "USD"
+  },
+  "soldout_variant": {
+    "source": "gpt",
+    "merchant_id": "acme",
+    "variant_id": "var_acme_merino_tee_m",
+    "currency": "USD"
+  },
+  "unknown_handle": {
+    "source": "gpt",
+    "merchant_id": "acme",
+    "product_handle": "does-not-exist",
+    "currency": "USD"
+  }
+}

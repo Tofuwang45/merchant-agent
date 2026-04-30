@@ -1,0 +1,10 @@
+{
+  "name": "@merchant-agent/contract",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generated TypeScript types from the merchant-agent backend OpenAPI document. Populate src/ via `openapi-typescript http://localhost:8000/openapi.json -o src/openapi.ts`.",
+  "scripts": {
+    "test": "echo 'no contract tests yet' && exit 0",
+    "typecheck": "echo 'no contract sources yet' && exit 0"
+  }
+}

@@ -5,7 +5,9 @@
   "packageManager": "pnpm@10.0.0",
   "scripts": {
     "test": "turbo test",
-    "typecheck": "turbo typecheck"
+    "typecheck": "turbo typecheck",
+    "test:gateway": "pnpm --filter @merchant-agent/api-gateway test",
+    "typecheck:gateway": "pnpm --filter @merchant-agent/api-gateway typecheck"
   },
   "devDependencies": {
     "turbo": "^2.5.0"
